@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sneha Dhakate — AEM Solution Architect and Technical Lead with 12+ years of enterprise IT experience.">
+  <title>Sneha Dhakate | AEM Solution Architect</title>
+  <style>
+    :root {
+      --navy: #081525; --navy-2: #10243b; --panel: #122941;
+      --gold: #d6b36a; --gold-light: #f0d99f; --white: #f7f8fb;
+      --muted: #aab7c7; --line: rgba(214,179,106,.23);
+      --max: 1160px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--navy); color: var(--white);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      line-height: 1.65; }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(var(--max), calc(100% - 44px)); margin: auto; }
+    header { position: sticky; top: 0; z-index: 10; background: rgba(8,21,37,.92);
+      backdrop-filter: blur(14px); border-bottom: 1px solid rgba(255,255,255,.08); }
+    nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { font-weight: 750; letter-spacing: .04em; }
+    .brand span { color: var(--gold); }
+    .navlinks { display: flex; flex-wrap: wrap; gap: 23px; color: var(--muted); font-size: .9rem; }
+    .navlinks a:hover { color: var(--gold-light); }
+    .hero { padding: 105px 0 88px; position: relative; overflow: hidden;
+      background: radial-gradient(ellipse at 78% 20%, rgba(214,179,106,.13), transparent 34%),
+                  linear-gradient(135deg, #081525 0%, #0d2035 58%, #10243b 100%); }
+    .eyebrow { color: var(--gold); text-transform: uppercase; letter-spacing: .2em; font-size: .76rem; font-weight: 700; }
+    h1 { font-size: clamp(2.7rem, 6vw, 5.3rem); line-height: 1.06; letter-spacing: -.045em; margin: 18px 0; max-width: 850px; }
+    h1 em { color: var(--gold-light); font-style: normal; }
+    .lead { color: #c2ccda; font-size: clamp(1.05rem, 2vw, 1.24rem); max-width: 760px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 34px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; padding: 12px 19px;
+      border-radius: 4px; font-weight: 700; font-size: .92rem; transition: .2s; }
+    .primary { background: var(--gold); color: #111b29; }
+    .primary:hover { background: var(--gold-light); transform: translateY(-2px); }
+    .secondary { border: 1px solid var(--line); color: var(--white); }
+    .secondary:hover { border-color: var(--gold); color: var(--gold-light); }
+    .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; margin-top: 70px;
+      max-width: 760px; background: var(--line); border: 1px solid var(--line); }
+    .stat { background: rgba(8,21,37,.72); padding: 19px 22px; }
+    .stat strong { display: block; color: var(--gold-light); font-size: 1.45rem; }
+    .stat span { color: var(--muted); font-size: .84rem; }
+    section { padding: 82px 0; }
+    .section-kicker { color: var(--gold); text-transform: uppercase; letter-spacing: .18em; font-size: .72rem; font-weight: 700; }
+    h2 { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.15; margin: 10px 0 22px; letter-spacing: -.03em; }
+    .intro { color: var(--muted); max-width: 760px; }
+    .two-col { display: grid; grid-template-columns: 1.1fr .9fr; gap: 54px; align-items: start; }
+    .panel { background: linear-gradient(145deg, rgba(18,41,65,.94), rgba(12,30,49,.94));
+      border: 1px solid rgba(255,255,255,.08); padding: 27px; border-radius: 8px; }
+    .panel h3 { margin: 0 0 12px; color: var(--gold-light); font-size: 1.08rem; }
+    .muted { color: var(--muted); }
+    .skills { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+    .skill { border: 1px solid var(--line); color: #e8edf4; background: rgba(214,179,106,.055);
+      padding: 7px 11px; border-radius: 3px; font-size: .86rem; }
+    .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin-top: 32px; }
+    .card { background: var(--panel); border: 1px solid rgba(255,255,255,.08); border-radius: 7px; padding: 25px; }
+    .card .tag { color: var(--gold); font-size: .72rem; text-transform: uppercase; letter-spacing: .13em; font-weight: 700; }
+    .card h3 { margin: 10px 0 9px; font-size: 1.25rem; }
+    .card p { color: var(--muted); margin: 0; font-size: .94rem; }
+    .card ul { color: #c4ceda; padding-left: 19px; font-size: .9rem; }
+    .leadership { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 30px; }
+    .leadership .card { padding: 22px; }
+    .leadership h3 { color: var(--gold-light); margin-top: 0; }
+    .timeline { border-left: 1px solid var(--line); margin: 30px 0 0 8px; padding-left: 26px; }
+    .role { position: relative; padding: 0 0 26px; }
+    .role:before { content: ""; position: absolute; width: 9px; height: 9px; border-radius: 50%;
+      background: var(--gold); left: -31px; top: 8px; box-shadow: 0 0 0 5px rgba(214,179,106,.1); }
+    .role h3 { margin: 0; font-size: 1.05rem; }
+    .role .when { color: var(--gold); font-size: .82rem; }
+    .role p { color: var(--muted); margin: 5px 0 0; }
+    .contact { background: linear-gradient(135deg, #10243b, #0a192a); border-top: 1px solid var(--line); }
+    footer { padding: 25px 0; color: #8493a6; font-size: .82rem; border-top: 1px solid rgba(255,255,255,.08); }
+    .note { color: #8797aa; font-size: .8rem; margin-top: 18px; }
+    @media (max-width: 760px) {
+      .navlinks { display: none; } .hero { padding: 76px 0 62px; }
+      .stats, .two-col, .grid, .leadership { grid-template-columns: 1fr; }
+      section { padding: 62px 0; } .wrap { width: min(100% - 32px, var(--max)); }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav aria-label="Main navigation">
+      <a class="brand" href="#home">SNEHA <span>DHAKATE</span></a>
+      <div class="navlinks">
+        <a href="#about">About</a><a href="#expertise">Expertise</a><a href="#architecture">Architecture</a>
+        <a href="#experience">Experience</a><a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="wrap">
+      <div class="eyebrow">AEM Solution Architecture · Technical Leadership · AEMaaCS</div>
+      <h1>Building scalable <em>digital experiences</em> with Adobe Experience Manager.</h1>
+      <p class="lead">I’m Sneha Dhakate, an AEM professional with 12.8 years of IT experience, focused on enterprise AEM solutions, cloud transformation, platform engineering and hands-on technical leadership.</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#architecture">Explore my expertise</a>
+        <a class="btn secondary" href="#contact">Connect with me</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>12.8 Years</strong><span>IT experience</span></div>
+        <div class="stat"><strong>AEM 6.5 &amp; Cloud</strong><span>Platform experience</span></div>
+        <div class="stat"><strong>5–8 Developers</strong><span>Team leadership experience</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap two-col">
+      <div>
+        <div class="section-kicker">01 / About</div>
+        <h2>Architecture thinking.<br>Engineering execution.</h2>
+        <p class="intro">I bring together solution design and hands-on delivery across Adobe Experience Manager implementations and modernization initiatives. My work spans AEM Sites, Assets, cloud migration, integrations, performance, and the technical practices needed to deliver maintainable enterprise platforms.</p>
+        <p class="intro">I work closely with architects, product owners, business stakeholders, QA and DevOps teams to translate requirements into implementation approaches, guide developers, review solutions and support delivery.</p>
+      </div>
+      <aside class="panel">
+        <h3>Professional focus</h3>
+        <p class="muted">Enterprise AEM platforms · AEM as a Cloud Service · Sites &amp; Assets · Migration and modernization · Technical leadership · Integration patterns</p>
+        <h3 style="margin-top:25px">Working approach</h3>
+        <p class="muted">Practical architecture, clear implementation standards, reusable components, secure integrations, performance-aware design and collaborative delivery.</p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="expertise" style="background:#0b1b2d">
+    <div class="wrap">
+      <div class="section-kicker">02 / Technical expertise</div>
+      <h2>Core platform capabilities</h2>
+      <p class="intro">A practical blend of AEM platform knowledge, Java-based development, cloud delivery and enterprise integration.</p>
+      <div class="skills">
+        <span class="skill">AEM 6.5</span><span class="skill">AEM as a Cloud Service</span><span class="skill">AEM Sites</span>
+        <span class="skill">AEM Assets / DAM</span><span class="skill">Java</span><span class="skill">Apache Sling</span>
+        <span class="skill">OSGi</span><span class="skill">Sling Models</span><span class="skill">Sling Servlets</span>
+        <span class="skill">HTL</span><span class="skill">Editable Templates</span><span class="skill">Core Components</span>
+        <span class="skill">Content Fragments</span><span class="skill">Experience Fragments</span><span class="skill">GraphQL</span>
+        <span class="skill">Dispatcher</span><span class="skill">Cloud Manager</span><span class="skill">CI/CD</span>
+        <span class="skill">REST API Integration</span><span class="skill">Dynamic Media</span><span class="skill">AEM Mocks</span>
+        <span class="skill">Component Policies</span><span class="skill">SEO</span><span class="skill">Accessibility</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="architecture">
+    <div class="wrap">
+      <div class="section-kicker">03 / Architecture &amp; delivery</div>
+      <h2>Designing for enterprise scale</h2>
+      <p class="intro">Areas where I contribute to technical decisions, implementation direction and delivery quality.</p>
+      <div class="grid">
+        <article class="card"><div class="tag">Cloud transformation</div><h3>AEM 6.5 to AEMaaCS</h3><p>Migration assessment and readiness, code and configuration modernization, cloud-compatible implementation patterns, pipeline alignment and environment validation.</p></article>
+        <article class="card"><div class="tag">Platform architecture</div><h3>Reusable AEM foundations</h3><p>Component architecture, editable templates, policies, shared capabilities, Sling Models and services designed for maintainability and consistent authoring.</p></article>
+        <article class="card"><div class="tag">Digital asset management</div><h3>DAM &amp; content operations</h3><p>Asset structure, metadata and taxonomy considerations, workflows, Dynamic Media capabilities and integration patterns for enterprise content operations.</p></article>
+        <article class="card"><div class="tag">Integration &amp; performance</div><h3>Connected experiences</h3><p>REST-based integrations, backend service patterns, caching considerations, Dispatcher rules, CDN coordination and performance troubleshooting.</p></article>
+      </div>
+      <div class="leadership">
+        <article class="card"><h3>Technical direction</h3><p class="muted">Break down requirements, assess options and dependencies, and guide teams on agreed solution and implementation patterns.</p></article>
+        <article class="card"><h3>Engineering quality</h3><p class="muted">Conduct design and code reviews, troubleshoot complex issues, and reinforce reusable, secure and supportable coding practices.</p></article>
+        <article class="card"><h3>Delivery leadership</h3><p class="muted">Support sprint planning, task allocation, mentoring, delivery tracking, risk identification and coordination with QA and business teams.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" style="background:#0b1b2d">
+    <div class="wrap two-col">
+      <div>
+        <div class="section-kicker">04 / Selected experience</div>
+        <h2>Enterprise delivery across industries</h2>
+        <p class="intro">Selected engagements and platform work. Detailed implementation examples can be added as approved, non-confidential case studies.</p>
+      </div>
+      <div class="timeline">
+        <div class="role"><div class="when">OCT 2025 – OCT 2026</div><h3>Publicis Sapient · Senior Associate Technology</h3><p>Diriyah and RACV engagements — AEM implementation and cloud-platform delivery.</p></div>
+        <div class="role"><div class="when">AUG 2022 – SEP 2025</div><h3>Tata Consultancy Services · Technical Lead</h3><p>Vanguard — enterprise AEM applications and technical leadership.</p></div>
+        <div class="role"><div class="when">DEC 2021 – AUG 2022</div><h3>Mindtree · Module Lead</h3><p>AEM and Adobe Commerce / Magento proof-of-concept work.</p></div>
+        <div class="role"><div class="when">AUG 2017 – DEC 2021</div><h3>Birlasoft · AEM Developer</h3><p>Royal Caribbean and earlier enterprise platform engagements.</p></div>
+      </div>
+    </div>
+    <div class="wrap" style="margin-top:30px">
+      <div class="grid">
+        <article class="card"><div class="tag">Case study · Cloud migration</div><h3>RACV | AEM modernization</h3><p>Contributed to AEM 6.5 to AEMaaCS migration activities, including assessment, code/configuration readiness, Dispatcher considerations, validation and coordination across delivery teams.</p></article>
+        <article class="card"><div class="tag">Case study · Enterprise platform</div><h3>Vanguard | AEM applications</h3><p>Technical lead experience across multiple AEM applications, supporting implementation direction, team coordination, technical reviews and delivery.</p></article>
+        <article class="card"><div class="tag">Case study · Digital experience</div><h3>Diriyah | AEM delivery</h3><p>AEM project experience including Dispatcher farm and URL configuration considerations as part of implementation delivery.</p></article>
+        <article class="card"><div class="tag">Case study · Digital platform</div><h3>Royal Caribbean | AEM</h3><p>Enterprise AEM development experience supporting digital content and experience capabilities.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <div class="section-kicker">05 / Contact</div>
+      <h2>Let’s discuss enterprise AEM opportunities.</h2>
+      <p class="intro">Interested in AEM Solution Architect, AEM Technical Lead and senior AEM platform opportunities across enterprise digital experience teams.</p>
+      <div class="hero-actions">
+        <!-- Replace the placeholders below with your real contact details before publishing. -->
+        <a class="btn primary" href="mailto:YOUR_EMAIL@example.com">Email me</a>
+        <a class="btn secondary" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+      <p class="note">Before publishing: replace the email and LinkedIn placeholders with your professional contact details. Add your approved resume PDF if you want a download button.</p>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> Sneha Dhakate · AEM Solution Architecture &amp; Technical Leadership</div></footer>
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
